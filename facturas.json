@@ -11472,5 +11472,67 @@
   "art": 59,
   "sub": 95.42,
   "total": 95.42
+ },
+ {
+  "uid": "35595bd7-db27-4a33-bc50-a607f8c2fe05",
+  "seq": 97,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00097",
+  "fecha": "2026-12-14T19:59:00.495Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "contado",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 8221.06,
+  "items": [
+   {
+    "codigo": "12554468",
+    "id": 14,
+    "producto": "KITKAT 4FNGR BRANCO 4(24X41,5G) BR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.52,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.52,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12352698",
+    "id": 25,
+    "producto": "NESTLE-SAVOY NAVIDAD 16(9X70G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.51,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 2.51,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12057192",
+    "id": 36,
+    "producto": "SAVOY® CARRÉ AVELLANAS 12(10X100G)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 4.72,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 4.72,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 3,
+  "sub": 8.75,
+  "total": 8.75
  }
 ]
