@@ -9574,5 +9574,67 @@
   "art": 2,
   "sub": 11.78,
   "total": 11.78
+ },
+ {
+  "uid": "a13cf9cf-3b9a-4b11-966b-5a7de74786cc",
+  "seq": 71,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00071",
+  "fecha": "2026-12-14T17:11:39.712Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO ",
+   "doc": "",
+   "tel": "",
+   "evento": "SAZONATODO Y NATURISIMO TOTAL A PAGAR BS 35956.57"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 26401.58,
+  "items": [
+   {
+    "codigo": "12373495",
+    "id": 16,
+    "producto": "MAGGI SOPA POLLO ESTRELLITAS 6(12X62G)VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.3,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.3,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12601204",
+    "id": 18,
+    "producto": "NESCAFE GOLD BLEND SGNT 6X200GN4PE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 22.87,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 22.87,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12408798",
+    "id": 39,
+    "producto": "SOPA DE POLLO C/ FIDEOS NF 62GR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.31,
+    "impuesto": 0,
+    "qty": 3,
+    "total": 3.93,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 5,
+  "sub": 28.1,
+  "total": 28.1
  }
 ]
