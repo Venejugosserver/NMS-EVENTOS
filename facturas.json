@@ -10947,5 +10947,41 @@
   "art": 4,
   "sub": 26.46,
   "total": 26.46
+ },
+ {
+  "uid": "eb5e9734-05aa-451b-89c2-dcd2361f67ec",
+  "seq": 90,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00090",
+  "fecha": "2026-12-14T19:11:18.202Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 14732.14,
+  "items": [
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 15.68,
+    "base": "bmxnnelij"
+   }
+  ],
+  "art": 2,
+  "sub": 15.68,
+  "total": 15.68
  }
 ]
