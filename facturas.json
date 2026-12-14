@@ -11045,5 +11045,80 @@
   "art": 7,
   "sub": 56.7,
   "total": 56.7
+ },
+ {
+  "uid": "4c95f273-efd3-4022-adb8-ed462d365d8f",
+  "seq": 92,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00092",
+  "fecha": "2026-12-14T19:21:53.641Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "YULEIDYS",
+   "doc": "CREDITO",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 37525.63,
+  "items": [
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.36,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12500552",
+    "id": 15,
+    "producto": "LA CAMPESINA LECPLV HIERRO 12X800GVE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.92,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 23.84,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12410122",
+    "id": 27,
+    "producto": "NESTUM PREBIO 1 FE+ WHEATHONEY24X225G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 4.12,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 8.24,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 5,
+    "total": 4.5,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 13,
+  "sub": 39.94,
+  "total": 39.94
  }
 ]
