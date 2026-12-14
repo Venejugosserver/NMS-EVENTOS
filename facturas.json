@@ -10751,5 +10751,41 @@
   "art": 5,
   "sub": 21.78,
   "total": 21.78
+ },
+ {
+  "uid": "4d09470f-2f03-4163-834c-5ef9e5394de9",
+  "seq": 86,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00086",
+  "fecha": "2026-12-14T18:34:42.723Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 3382.38,
+  "items": [
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.6,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 4,
+  "sub": 3.6,
+  "total": 3.6
  }
 ]
