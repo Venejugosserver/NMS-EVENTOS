@@ -11374,5 +11374,41 @@
   "art": 13,
   "sub": 29.29,
   "total": 29.29
+ },
+ {
+  "uid": "c2e6132a-727d-4462-bd64-44d4127a2d5e",
+  "seq": 95,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00095",
+  "fecha": "2026-12-14T19:51:37.451Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "zulay Maria Vazquez",
+   "doc": "CREDITO",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 19279.57,
+  "items": [
+   {
+    "codigo": "12743912",
+    "id": 44,
+    "producto": "TORONTO NAV CHOCOLATE 24(36X9G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.57,
+    "impuesto": 0,
+    "qty": 36,
+    "total": 20.52,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 36,
+  "sub": 20.52,
+  "total": 20.52
  }
 ]
