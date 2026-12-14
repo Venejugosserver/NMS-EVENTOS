@@ -7791,5 +7791,67 @@
   "art": 180,
   "sub": 102.6,
   "total": 102.6
+ },
+ {
+  "uid": "1dd2a089-20a0-4bea-8ed7-63d2449d5dd3",
+  "seq": 50,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00050",
+  "fecha": "2026-12-14T15:56:52.960Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 22878.24,
+  "items": [
+   {
+    "codigo": "12500552",
+    "id": 15,
+    "producto": "LA CAMPESINA LECPLV HIERRO 12X800GVE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.92,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 11.92,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13502341",
+    "id": 32,
+    "producto": "SAVOY CHOCOLATE CON LECHE 32(10X15G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.65,
+    "impuesto": 0,
+    "qty": 10,
+    "total": 6.5,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12381710",
+    "id": 35,
+    "producto": "SAVOY POSTRES 55% DE CACAO (4X200G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 5.93,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.93,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 12,
+  "sub": 24.35,
+  "total": 24.35
  }
 ]
