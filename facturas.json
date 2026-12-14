@@ -8182,5 +8182,67 @@
   "art": 16,
   "sub": 38.8,
   "total": 38.8
+ },
+ {
+  "uid": "5d6f46ec-b080-43d0-acac-827b63b5d1fd",
+  "seq": 54,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00054",
+  "fecha": "2026-12-14T16:08:43.344Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": "PING PONG 3"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 12449.14,
+  "items": [
+   {
+    "codigo": "440662",
+    "id": 2,
+    "producto": "CALDO POLLO 8 (92 GR)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.33,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 2.33,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "441076",
+    "id": 22,
+    "producto": "NESTEA DURAZNO SOBRES 90 GR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.54,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 3.08,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.84,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 4,
+  "sub": 13.25,
+  "total": 13.25
  }
 ]
