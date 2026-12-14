@@ -8443,5 +8443,80 @@
   "art": 1,
   "sub": 5.05,
   "total": 5.05
+ },
+ {
+  "uid": "84b80229-bb6b-4958-abc1-d196a3e271c7",
+  "seq": 58,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00058",
+  "fecha": "2026-12-14T16:20:23.264Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO ",
+   "doc": "",
+   "tel": "",
+   "evento": "3718738 BS"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 27275.37,
+  "items": [
+   {
+    "codigo": "500031",
+    "id": 1,
+    "producto": "KKO TAZA BOLSA 200GR",
+    "linea": "Sin línea",
+    "marca": "CACAO REAL",
+    "unidad": "UNI",
+    "precio": 5.05,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.05,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 1.8,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13502341",
+    "id": 32,
+    "producto": "SAVOY CHOCOLATE CON LECHE 32(10X15G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.65,
+    "impuesto": 0,
+    "qty": 10,
+    "total": 6.5,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 15.68,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 15,
+  "sub": 29.03,
+  "total": 29.03
  }
 ]
