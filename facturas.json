@@ -9424,5 +9424,119 @@
   "art": 152,
   "sub": 236.74,
   "total": 236.74
+ },
+ {
+  "uid": "c1e194ed-a288-4a63-948c-f56ae7ecaf5b",
+  "seq": 69,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00069",
+  "fecha": "2026-12-14T17:02:49.400Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": "PING PONG 3 3.90 TOTAL 24353.13"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 20689.07,
+  "items": [
+   {
+    "codigo": "440662",
+    "id": 2,
+    "producto": "CALDO POLLO 8 (92 GR)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.33,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 2.33,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12342433",
+    "id": 9,
+    "producto": "GALAK CHOCOLATE BLANCO 24(12X30G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.23,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.23,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12554468",
+    "id": 14,
+    "producto": "KITKAT 4FNGR BRANCO 4(24X41,5G) BR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.52,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.52,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 3,
+    "total": 2.7,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12055663",
+    "id": 38,
+    "producto": "SAVOY® LECHE 24(12X30G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.23,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.23,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.84,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "415",
+    "id": 50,
+    "producto": "CROSTATINA GUAYABA PAQ 6 X 240GR",
+    "linea": "Sin línea",
+    "marca": "ONCE-ONCE",
+    "unidad": "DIS",
+    "precio": 5.17,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.17,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 9,
+  "sub": 22.02,
+  "total": 22.02
  }
 ]
