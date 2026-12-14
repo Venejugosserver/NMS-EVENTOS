@@ -11410,5 +11410,67 @@
   "art": 36,
   "sub": 20.52,
   "total": 20.52
+ },
+ {
+  "uid": "5b2cd67d-dbc9-4b46-b2df-9a2ab8e13632",
+  "seq": 96,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00096",
+  "fecha": "2026-12-14T19:57:38.286Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "Colegio Merici",
+   "doc": "pagado  referencia 540337",
+   "tel": "",
+   "evento": "emitir factura Elvira Antonino telefono 04123281273"
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 89651.86,
+  "items": [
+   {
+    "codigo": "13502341",
+    "id": 32,
+    "producto": "SAVOY CHOCOLATE CON LECHE 32(10X15G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.65,
+    "impuesto": 0,
+    "qty": 50,
+    "total": 32.5,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12381710",
+    "id": 35,
+    "producto": "SAVOY POSTRES 55% DE CACAO (4X200G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 5.93,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 23.72,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 5,
+    "total": 39.2,
+    "base": "bmxnoxtii"
+   }
+  ],
+  "art": 59,
+  "sub": 95.42,
+  "total": 95.42
  }
 ]
