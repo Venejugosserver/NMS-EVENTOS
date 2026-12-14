@@ -7755,5 +7755,41 @@
   "art": 6,
   "sub": 36.29,
   "total": 36.29
+ },
+ {
+  "uid": "a5f90a6d-fc57-4bf5-8b3b-9f0c27e9bc7b",
+  "seq": 49,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00049",
+  "fecha": "2026-12-14T15:50:43.116Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "Colegio Merici",
+   "doc": "",
+   "tel": "",
+   "evento": "emitir Factura a nombre del colegio"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 96398.66,
+  "items": [
+   {
+    "codigo": "12743912",
+    "id": 44,
+    "producto": "TORONTO NAV CHOCOLATE 24(36X9G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.57,
+    "impuesto": 0,
+    "qty": 180,
+    "total": 102.6,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 180,
+  "sub": 102.6,
+  "total": 102.6
  }
 ]
