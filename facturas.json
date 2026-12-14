@@ -10076,5 +10076,80 @@
   "art": 5,
   "sub": 5.56,
   "total": 5.56
+ },
+ {
+  "uid": "87e5c73f-e015-46e8-9ed4-8b2746778c3d",
+  "seq": 77,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00077",
+  "fecha": "2026-12-14T17:52:37.317Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 15512.1,
+  "items": [
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 1.68,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12500552",
+    "id": 15,
+    "producto": "LA CAMPESINA LECPLV HIERRO 12X800GVE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.92,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 11.92,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12327151",
+    "id": 29,
+    "producto": "RIKITI CHOCO MANI (12X30G)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.23,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.23,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12131304",
+    "id": 41,
+    "producto": "SUSY® CHOCOLATE MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 1.68,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 6,
+  "sub": 16.51,
+  "total": 16.51
  }
 ]
