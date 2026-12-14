@@ -9183,5 +9183,67 @@
   "art": 20,
   "sub": 29.44,
   "total": 29.44
+ },
+ {
+  "uid": "4d8af8c1-921b-4226-882a-dc8f2273c895",
+  "seq": 67,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00067",
+  "fecha": "2026-12-14T16:44:46.838Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 12824.97,
+  "items": [
+   {
+    "codigo": "12609849",
+    "id": 23,
+    "producto": "NESTEA LIMON 8X520G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.02,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.02,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12352698",
+    "id": 25,
+    "producto": "NESTLE-SAVOY NAVIDAD 16(9X70G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.51,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 2.51,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12124086",
+    "id": 37,
+    "producto": "SAVOY® LECHE (5X130G)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 4.12,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 4.12,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 3,
+  "sub": 13.65,
+  "total": 13.65
  }
 ]
