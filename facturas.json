@@ -8668,5 +8668,80 @@
   "art": 20,
   "sub": 32.78,
   "total": 32.78
+ },
+ {
+  "uid": "bc834a5f-1c6c-45ce-ac2d-0905399edfd9",
+  "seq": 61,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00061",
+  "fecha": "2026-12-14T16:29:29.655Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": "MINI CARRE 1"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 55574.86,
+  "items": [
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 6,
+    "total": 5.04,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12352698",
+    "id": 25,
+    "producto": "NESTLE-SAVOY NAVIDAD 16(9X70G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.51,
+    "impuesto": 0,
+    "qty": 9,
+    "total": 22.59,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12057192",
+    "id": 36,
+    "producto": "SAVOY® CARRÉ AVELLANAS 12(10X100G)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 4.72,
+    "impuesto": 0,
+    "qty": 3,
+    "total": 14.16,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13383235",
+    "id": 42,
+    "producto": "SVELTY LECHE DESCREMADA 18X400G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 8.68,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 17.36,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 20,
+  "sub": 59.15,
+  "total": 59.15
  }
 ]
