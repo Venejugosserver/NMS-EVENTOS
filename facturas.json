@@ -8407,5 +8407,41 @@
   "art": 12,
   "sub": 62.2,
   "total": 62.2
+ },
+ {
+  "uid": "c5eb7cd6-d146-4133-a2d3-0976ea48cda2",
+  "seq": 57,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00057",
+  "fecha": "2026-12-14T16:14:08.928Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 4744.77,
+  "items": [
+   {
+    "codigo": "500031",
+    "id": 1,
+    "producto": "KKO TAZA BOLSA 200GR",
+    "linea": "Sin línea",
+    "marca": "CACAO REAL",
+    "unidad": "UNI",
+    "precio": 5.05,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.05,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 1,
+  "sub": 5.05,
+  "total": 5.05
  }
 ]
