@@ -8345,5 +8345,67 @@
   "art": 42,
   "sub": 51.31,
   "total": 51.31
+ },
+ {
+  "uid": "85d06494-6d9b-4d21-9191-a13efbf6e306",
+  "seq": 56,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00056",
+  "fecha": "2026-12-14T16:13:16.880Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO ",
+   "doc": "",
+   "tel": "",
+   "evento": "PING PONG 2"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 58440.51,
+  "items": [
+   {
+    "codigo": "12381710",
+    "id": 35,
+    "producto": "SAVOY POSTRES 55% DE CACAO (4X200G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 5.93,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 23.72,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12781256",
+    "id": 40,
+    "producto": "SUSY NAV GALLETA MP 60(4X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.94,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.76,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13383235",
+    "id": 42,
+    "producto": "SVELTY LECHE DESCREMADA 18X400G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 8.68,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 34.72,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 12,
+  "sub": 62.2,
+  "total": 62.2
  }
 ]
