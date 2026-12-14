@@ -10526,5 +10526,67 @@
   "art": 4,
   "sub": 28.74,
   "total": 28.74
+ },
+ {
+  "uid": "cd1e2995-efd7-4284-a680-66aa78685361",
+  "seq": 83,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00083",
+  "fecha": "2026-12-14T18:28:08.355Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO ",
+   "doc": "",
+   "tel": "",
+   "evento": "PAGO MOVIL"
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 28177.1,
+  "items": [
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 25,
+    "total": 22.5,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "59",
+    "id": 51,
+    "producto": "GALLETAS MARIELITAS CHIPS 96GRS",
+    "linea": "Sin línea",
+    "marca": "ONCE-ONCE",
+    "unidad": "DIS",
+    "precio": 1.6,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.6,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "40",
+    "id": 52,
+    "producto": "PANETTONE DE FRUTAS 500GR",
+    "linea": "Sin línea",
+    "marca": "ONCE-ONCE",
+    "unidad": "UNI",
+    "precio": 5.89,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.89,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 27,
+  "sub": 29.99,
+  "total": 29.99
  }
 ]
