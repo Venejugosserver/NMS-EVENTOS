@@ -8019,5 +8019,93 @@
   "art": 32,
   "sub": 57.72,
   "total": 57.72
+ },
+ {
+  "uid": "99b97b3d-114d-4113-afbd-b13ece7514e4",
+  "seq": 52,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00052",
+  "fecha": "2026-12-14T16:03:36.929Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": "PING PONG 2 UNIDADES"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 23357.41,
+  "items": [
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.36,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12326698",
+    "id": 20,
+    "producto": "NESCAFE TRADICIÓN DAWN JAR 18X85G CO",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.2,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.2,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 3,
+    "total": 2.7,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12781256",
+    "id": 40,
+    "producto": "SUSY NAV GALLETA MP 60(4X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.94,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.76,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.84,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 13,
+  "sub": 24.86,
+  "total": 24.86
  }
 ]
