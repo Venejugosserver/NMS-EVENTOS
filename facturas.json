@@ -11273,5 +11273,106 @@
   "art": 34,
   "sub": 83.14,
   "total": 83.14
+ },
+ {
+  "uid": "43b6d064-78ec-4bc0-81b9-abf04cec66a9",
+  "seq": 94,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00094",
+  "fecha": "2026-12-14T19:42:17.497Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "Eucaris urbina",
+   "doc": "credito",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 27519.42,
+  "items": [
+   {
+    "codigo": "12332027",
+    "id": 3,
+    "producto": "CERELAC SACHET 24X400G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 6.35,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 6.35,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 3,
+    "total": 2.52,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12601184",
+    "id": 19,
+    "producto": "NESCAFE GOLD FIRMA TARRO 12X100G N5 AR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.12,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 11.12,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "441076",
+    "id": 22,
+    "producto": "NESTEA DURAZNO SOBRES 90 GR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.54,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 3.08,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.6,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12408798",
+    "id": 39,
+    "producto": "SOPA DE POLLO C/ FIDEOS NF 62GR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.31,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 2.62,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 13,
+  "sub": 29.29,
+  "total": 29.29
  }
 ]
