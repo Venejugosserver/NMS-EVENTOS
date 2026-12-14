@@ -8518,5 +8518,54 @@
   "art": 15,
   "sub": 29.03,
   "total": 29.03
+ },
+ {
+  "uid": "7235f31b-469f-4b80-8e78-b018aa1e272b",
+  "seq": 59,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00059",
+  "fecha": "2026-12-14T16:22:21.527Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": "DELIGT DE 27 GRS 8"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 23977.52,
+  "items": [
+   {
+    "codigo": "12055663",
+    "id": 38,
+    "producto": "SAVOY® LECHE 24(12X30G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.23,
+    "impuesto": 0,
+    "qty": 8,
+    "total": 9.84,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 15.68,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 10,
+  "sub": 25.52,
+  "total": 25.52
  }
 ]
