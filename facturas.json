@@ -9636,5 +9636,80 @@
   "art": 5,
   "sub": 28.1,
   "total": 28.1
+ },
+ {
+  "uid": "3a981bfc-4407-4023-84e0-cd866bb675b3",
+  "seq": 72,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00072",
+  "fecha": "2026-12-14T17:13:36.104Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 33335.52,
+  "items": [
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.36,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12781256",
+    "id": 40,
+    "producto": "SUSY NAV GALLETA MP 60(4X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.94,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.76,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.84,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12743912",
+    "id": 44,
+    "producto": "TORONTO NAV CHOCOLATE 24(36X9G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.57,
+    "impuesto": 0,
+    "qty": 36,
+    "total": 20.52,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 45,
+  "sub": 35.48,
+  "total": 35.48
  }
 ]
