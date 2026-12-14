@@ -10291,5 +10291,41 @@
   "art": 15,
   "sub": 49.8,
   "total": 49.8
+ },
+ {
+  "uid": "67a29f3c-5bb9-40c8-b8aa-ae558c9b776a",
+  "seq": 79,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00079",
+  "fecha": "2026-12-14T17:56:05.397Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 4434.71,
+  "items": [
+   {
+    "codigo": "12057192",
+    "id": 36,
+    "producto": "SAVOY® CARRÉ AVELLANAS 12(10X100G)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 4.72,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 4.72,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 1,
+  "sub": 4.72,
+  "total": 4.72
  }
 ]
