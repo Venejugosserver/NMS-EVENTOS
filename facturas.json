@@ -9538,5 +9538,41 @@
   "art": 9,
   "sub": 22.02,
   "total": 22.02
+ },
+ {
+  "uid": "5840f54f-2751-46ee-9c2b-f988c07fb255",
+  "seq": 70,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00070",
+  "fecha": "2026-12-14T17:11:08.800Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO ",
+   "doc": "PAGO MOVIL",
+   "tel": "",
+   "evento": "CAFE SAN DOMINGO9 DE 500 GRS 6.3"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 11067.99,
+  "items": [
+   {
+    "codigo": "40",
+    "id": 52,
+    "producto": "PANETTONE DE FRUTAS 500GR",
+    "linea": "Sin línea",
+    "marca": "ONCE-ONCE",
+    "unidad": "UNI",
+    "precio": 5.89,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 11.78,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 2,
+  "sub": 11.78,
+  "total": 11.78
  }
 ]
