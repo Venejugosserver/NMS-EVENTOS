@@ -10014,5 +10014,67 @@
   "art": 4,
   "sub": 15.56,
   "total": 15.56
+ },
+ {
+  "uid": "044c025e-0d4c-4aa0-81a4-0c5528366827",
+  "seq": 76,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00076",
+  "fecha": "2026-12-14T17:51:15.965Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 5223.94,
+  "items": [
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 1.68,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12554468",
+    "id": 14,
+    "producto": "KITKAT 4FNGR BRANCO 4(24X41,5G) BR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.52,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 3.04,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12131304",
+    "id": 41,
+    "producto": "SUSY® CHOCOLATE MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 0.84,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 5,
+  "sub": 5.56,
+  "total": 5.56
  }
 ]
