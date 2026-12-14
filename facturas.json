@@ -10787,5 +10787,54 @@
   "art": 4,
   "sub": 3.6,
   "total": 3.6
+ },
+ {
+  "uid": "ed7b7086-46c1-45ce-8bdb-9577534976bc",
+  "seq": 87,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00087",
+  "fecha": "2026-12-14T18:38:43.517Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 2001.24,
+  "items": [
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 0.9,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12055663",
+    "id": 38,
+    "producto": "SAVOY® LECHE 24(12X30G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.23,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.23,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 2,
+  "sub": 2.13,
+  "total": 2.13
  }
 ]
