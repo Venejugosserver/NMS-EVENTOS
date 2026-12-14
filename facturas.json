@@ -10327,5 +10327,80 @@
   "art": 1,
   "sub": 4.72,
   "total": 4.72
+ },
+ {
+  "uid": "498b1e14-ee0b-4e95-8227-802f69355a13",
+  "seq": 80,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00080",
+  "fecha": "2026-12-14T17:58:49.452Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO ",
+   "doc": "PAGO M OVIL",
+   "tel": "",
+   "evento": "PING PONG 8 UNIDADES TOTAL 22417.66"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 12646.45,
+  "items": [
+   {
+    "codigo": "500031",
+    "id": 1,
+    "producto": "KKO TAZA BOLSA 200GR",
+    "linea": "Sin línea",
+    "marca": "CACAO REAL",
+    "unidad": "UNI",
+    "precio": 5.05,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.05,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12131599",
+    "id": 4,
+    "producto": "COCOSETTE® MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 1.68,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12131304",
+    "id": 41,
+    "producto": "SUSY® CHOCOLATE MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 0.84,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "40",
+    "id": 52,
+    "producto": "PANETTONE DE FRUTAS 500GR",
+    "linea": "Sin línea",
+    "marca": "ONCE-ONCE",
+    "unidad": "UNI",
+    "precio": 5.89,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.89,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 5,
+  "sub": 13.46,
+  "total": 13.46
  }
 ]
