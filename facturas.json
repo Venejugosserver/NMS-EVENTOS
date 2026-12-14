@@ -10983,5 +10983,67 @@
   "art": 2,
   "sub": 15.68,
   "total": 15.68
+ },
+ {
+  "uid": "223a43a3-ce44-481f-af89-affd0068bea6",
+  "seq": 91,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00091",
+  "fecha": "2026-12-14T19:18:31.569Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "LIRIS CARDENAS",
+   "doc": "CREDITO",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 53272.49,
+  "items": [
+   {
+    "codigo": "12332027",
+    "id": 3,
+    "producto": "CERELAC SACHET 24X400G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 6.35,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 12.7,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12500552",
+    "id": 15,
+    "producto": "LA CAMPESINA LECPLV HIERRO 12X800GVE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.92,
+    "impuesto": 0,
+    "qty": 3,
+    "total": 35.76,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12409154",
+    "id": 26,
+    "producto": "NESTUM PBIO1 IRON+ 3 CEREALS 24X225G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 4.12,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 8.24,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 7,
+  "sub": 56.7,
+  "total": 56.7
  }
 ]
