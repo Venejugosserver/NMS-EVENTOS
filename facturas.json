@@ -10872,5 +10872,80 @@
   "art": 4,
   "sub": 3.76,
   "total": 3.76
+ },
+ {
+  "uid": "f37f9ba4-1416-4375-bb20-8653cff51730",
+  "seq": 89,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00089",
+  "fecha": "2026-12-14T18:50:05.226Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 24860.49,
+  "items": [
+   {
+    "codigo": "12554468",
+    "id": 14,
+    "producto": "KITKAT 4FNGR BRANCO 4(24X41,5G) BR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.52,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.52,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12500552",
+    "id": 15,
+    "producto": "LA CAMPESINA LECPLV HIERRO 12X800GVE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.92,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 11.92,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12621954",
+    "id": 17,
+    "producto": "NESCAFE CLASSIC DECAF TARRO 6X100G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 8.48,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 8.48,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "44",
+    "id": 54,
+    "producto": "PANQUE VAINILLA PAQUETE 390G X 6",
+    "linea": "Sin línea",
+    "marca": "ONCE-ONCE",
+    "unidad": "DIS",
+    "precio": 4.54,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 4.54,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 4,
+  "sub": 26.46,
+  "total": 26.46
  }
 ]
