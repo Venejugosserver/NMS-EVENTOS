@@ -8567,5 +8567,106 @@
   "art": 10,
   "sub": 25.52,
   "total": 25.52
+ },
+ {
+  "uid": "d3c395dd-2a92-45fe-8103-db2ae95f5e59",
+  "seq": 60,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00060",
+  "fecha": "2026-12-14T16:25:01.423Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": "TOTAL 41734.81"
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 30798.71,
+  "items": [
+   {
+    "codigo": "12474990",
+    "id": 8,
+    "producto": "DELICIAS PASTA BECHAMEL SACHET 24X50G PE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.3,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 1.3,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12373495",
+    "id": 16,
+    "producto": "MAGGI SOPA POLLO ESTRELLITAS 6(12X62G)VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.3,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 5.2,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "441076",
+    "id": 22,
+    "producto": "NESTEA DURAZNO SOBRES 90 GR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.54,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 6.16,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 5,
+    "total": 4.5,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12381710",
+    "id": 35,
+    "producto": "SAVOY POSTRES 55% DE CACAO (4X200G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 5.93,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 11.86,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12781256",
+    "id": 40,
+    "producto": "SUSY NAV GALLETA MP 60(4X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.94,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.76,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 20,
+  "sub": 32.78,
+  "total": 32.78
  }
 ]
