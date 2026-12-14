@@ -10402,5 +10402,67 @@
   "art": 5,
   "sub": 13.46,
   "total": 13.46
+ },
+ {
+  "uid": "4328a7d0-11e9-4c9f-9e36-d9a6990ed550",
+  "seq": 81,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00081",
+  "fecha": "2026-12-14T18:10:33.228Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 14318.87,
+  "items": [
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 0.9,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13502341",
+    "id": 32,
+    "producto": "SAVOY CHOCOLATE CON LECHE 32(10X15G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.65,
+    "impuesto": 0,
+    "qty": 10,
+    "total": 6.5,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13681556",
+    "id": 43,
+    "producto": "TORONTO CHOCOLATE MOCA 48X125G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.84,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.84,
+    "base": "bmxnl6xlx"
+   }
+  ],
+  "art": 12,
+  "sub": 15.24,
+  "total": 15.24
  }
 ]
