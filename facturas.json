@@ -8743,5 +8743,119 @@
   "art": 20,
   "sub": 59.15,
   "total": 59.15
+ },
+ {
+  "uid": "88264259-09cf-43fe-bda1-3f6d472453ec",
+  "seq": 62,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00062",
+  "fecha": "2026-12-14T16:32:18.479Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO ",
+   "doc": "",
+   "tel": "",
+   "evento": "PAGO MOVIL "
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 40936.55,
+  "items": [
+   {
+    "codigo": "440662",
+    "id": 2,
+    "producto": "CALDO POLLO 8 (92 GR)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.33,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 4.66,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12601184",
+    "id": 19,
+    "producto": "NESCAFE GOLD FIRMA TARRO 12X100G N5 AR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.12,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 11.12,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "14532236",
+    "id": 21,
+    "producto": "NEST CREMA DE LECHE DUOPACK 24(2X300G)VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 6.78,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 6.78,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "441076",
+    "id": 22,
+    "producto": "NESTEA DURAZNO SOBRES 90 GR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.54,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 6.16,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12267655",
+    "id": 24,
+    "producto": "NESTLE LECHE CONDENSADA 395G (E)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 3.56,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 7.12,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 1.8,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12381710",
+    "id": 35,
+    "producto": "SAVOY POSTRES 55% DE CACAO (4X200G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 5.93,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.93,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 13,
+  "sub": 43.57,
+  "total": 43.57
  }
 ]
