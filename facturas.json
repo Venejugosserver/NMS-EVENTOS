@@ -10836,5 +10836,41 @@
   "art": 2,
   "sub": 2.13,
   "total": 2.13
+ },
+ {
+  "uid": "ac187427-0bf0-4567-9444-aa0e6821747f",
+  "seq": 88,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00088",
+  "fecha": "2026-12-14T18:45:59.906Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 3532.71,
+  "items": [
+   {
+    "codigo": "12781256",
+    "id": 40,
+    "producto": "SUSY NAV GALLETA MP 60(4X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.94,
+    "impuesto": 0,
+    "qty": 4,
+    "total": 3.76,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 4,
+  "sub": 3.76,
+  "total": 3.76
  }
 ]
