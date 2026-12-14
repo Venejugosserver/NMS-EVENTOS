@@ -8244,5 +8244,106 @@
   "art": 4,
   "sub": 13.25,
   "total": 13.25
+ },
+ {
+  "uid": "abf6c235-a5bd-4ff2-8e47-a20d659fd20d",
+  "seq": 55,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00055",
+  "fecha": "2026-12-14T16:11:07.528Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": "PING PONG CAJA MAS UNO "
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 48208.73,
+  "items": [
+   {
+    "codigo": "500031",
+    "id": 1,
+    "producto": "KKO TAZA BOLSA 200GR",
+    "linea": "Sin línea",
+    "marca": "CACAO REAL",
+    "unidad": "UNI",
+    "precio": 5.05,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.05,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12326698",
+    "id": 20,
+    "producto": "NESCAFE TRADICIÓN DAWN JAR 18X85G CO",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 7.2,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 7.2,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "14532236",
+    "id": 21,
+    "producto": "NEST CREMA DE LECHE DUOPACK 24(2X300G)VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 6.78,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 6.78,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "441076",
+    "id": 22,
+    "producto": "NESTEA DURAZNO SOBRES 90 GR",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 1.54,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 3.08,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13383235",
+    "id": 42,
+    "producto": "SVELTY LECHE DESCREMADA 18X400G VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 8.68,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 8.68,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12743912",
+    "id": 44,
+    "producto": "TORONTO NAV CHOCOLATE 24(36X9G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.57,
+    "impuesto": 0,
+    "qty": 36,
+    "total": 20.52,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 42,
+  "sub": 51.31,
+  "total": 51.31
  }
 ]
