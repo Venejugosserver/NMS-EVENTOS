@@ -10588,5 +10588,80 @@
   "art": 27,
   "sub": 29.99,
   "total": 29.99
+ },
+ {
+  "uid": "46cebd14-59a8-4c3f-9fd9-e165f23d3ae4",
+  "seq": 84,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00084",
+  "fecha": "2026-12-14T18:31:40.861Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "YOSWER ",
+   "doc": "CREDITO",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.55,
+  "tasaFecha": "2026-12-11",
+  "totalBs": 27369.09,
+  "items": [
+   {
+    "codigo": "440662",
+    "id": 2,
+    "producto": "CALDO POLLO 8 (92 GR)",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.33,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 4.66,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12500552",
+    "id": 15,
+    "producto": "LA CAMPESINA LECPLV HIERRO 12X800GVE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.92,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 11.92,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12352698",
+    "id": 25,
+    "producto": "NESTLE-SAVOY NAVIDAD 16(9X70G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.51,
+    "impuesto": 0,
+    "qty": 3,
+    "total": 7.53,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "BF0001",
+    "id": 47,
+    "producto": "BOTECITO FUDGE 300GR X 6",
+    "linea": "Sin línea",
+    "marca": "ONCE-ONCE",
+    "unidad": "DIS",
+    "precio": 5.02,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 5.02,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 7,
+  "sub": 29.13,
+  "total": 29.13
  }
 ]
