@@ -9095,5 +9095,93 @@
   "art": 108,
   "sub": 61.56,
   "total": 61.56
+ },
+ {
+  "uid": "27250543-d5aa-472a-9af4-ce0e4221f856",
+  "seq": 66,
+  "caja": "2RJW",
+  "numero": "NMS-2RJW-00066",
+  "fecha": "2026-12-14T16:41:26.070Z",
+  "estado": "guardada",
+  "cliente": {
+   "nombre": "CONTADO",
+   "doc": "",
+   "tel": "",
+   "evento": ""
+  },
+  "iva": 0,
+  "tasa": 939.5581,
+  "tasaFecha": "2026-12-15",
+  "totalBs": 27660.59,
+  "items": [
+   {
+    "codigo": "12500552",
+    "id": 15,
+    "producto": "LA CAMPESINA LECPLV HIERRO 12X800GVE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 11.92,
+    "impuesto": 0,
+    "qty": 1,
+    "total": 11.92,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12352698",
+    "id": 25,
+    "producto": "NESTLE-SAVOY NAVIDAD 16(9X70G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 2.51,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 5.02,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12087277",
+    "id": 31,
+    "producto": "SAMBA® FRESA DISPLAY 16(20X32G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.9,
+    "impuesto": 0,
+    "qty": 2,
+    "total": 1.8,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "13502341",
+    "id": 32,
+    "producto": "SAVOY CHOCOLATE CON LECHE 32(10X15G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.65,
+    "impuesto": 0,
+    "qty": 10,
+    "total": 6.5,
+    "base": "bmxmjmmu1"
+   },
+   {
+    "codigo": "12131304",
+    "id": 41,
+    "producto": "SUSY® CHOCOLATE MAXI 12(18X50G) VE",
+    "linea": "Sin línea",
+    "marca": "NESTLE",
+    "unidad": "UNI",
+    "precio": 0.84,
+    "impuesto": 0,
+    "qty": 5,
+    "total": 4.2,
+    "base": "bmxmjmmu1"
+   }
+  ],
+  "art": 20,
+  "sub": 29.44,
+  "total": 29.44
  }
 ]
